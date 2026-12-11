@@ -1,0 +1,31 @@
+﻿# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish/
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Secrets & Environment
+.env
+*.secret.json
+appsettings.Local.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local Academic Report
+ACADEMIC_PROJECT_REPORT.md
+
+PROJECT_MEMORY.md
+PROJECT_REPORT.md

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">BloodLink</string>
+    <string name="back">Back</string>
+    <string name="reload">Refresh</string>
+    <string name="name">Full name</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="open_register">Create an account</string>
+    <string name="profile">Donor profile</string>
+    <string name="invitations">Invitations and pledges</string>
+    <string name="notifications">Notifications</string>
+    <string name="history">Donation history</string>
+    <string name="sign_out">Sign out</string>
+    <string name="city">City</string>
+    <string name="area">Area</string>
+    <string name="birth_date">Birth date</string>
+    <string name="donation_date">Last donation (YYYY-MM-DD, optional)</string>
+    <string name="radius">Search radius in km (1–100)</string>
+    <string name="share_location">Share my location for matching</string>
+    <string name="capture_location">Use Current GPS Location</string>
+    <string name="available">Available for invitations</string>
+    <string name="request_alerts">Receive request invitations</string>
+    <string name="save_profile">Save donor profile</string>
+    <string name="accept">Accept pledge</string>
+    <string name="decline">Decline</string>
+    <string name="more">Load more</string>
+    <string name="retry">Retry</string>
+    <string name="group">Blood group</string>
+    <string name="role">Account type</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- USB devices use device loopback with adb reverse. -->
+        <domain>127.0.0.1</domain>
+        <!-- The emulator can also reach the host through its loopback alias. -->
+        <domain>10.0.2.2</domain>
+        <domain>localhost</domain>
+    </domain-config>
+</network-security-config>

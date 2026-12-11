@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_home" type="id" />
+    <item name="nav_activity" type="id" />
+    <item name="nav_inbox" type="id" />
+    <item name="nav_operations" type="id" />
+    <item name="nav_profile" type="id" />
+</resources>

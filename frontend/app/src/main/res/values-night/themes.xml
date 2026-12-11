@@ -1,0 +1,18 @@
+<resources>
+    <style name="Base.Theme.BloodLink" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFB2B8</item>
+        <item name="colorOnPrimary">#5F1324</item>
+        <item name="colorPrimaryContainer">#8A2323</item>
+        <item name="colorOnPrimaryContainer">#FFDADE</item>
+        <item name="colorSurface">#0F1419</item>
+        <item name="colorOnSurface">#F1DFE1</item>
+        <item name="colorSecondaryContainer">#553D00</item>
+        <item name="colorOnSecondaryContainer">#FFE3A3</item>
+        <item name="colorTertiaryContainer">#194C40</item>
+        <item name="colorOnTertiaryContainer">#BEECDD</item>
+        <item name="colorErrorContainer">#7C2D38</item>
+        <item name="colorOnErrorContainer">#FFDAD9</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+    <style name="Theme.BloodLink" parent="Base.Theme.BloodLink" />
+</resources>
